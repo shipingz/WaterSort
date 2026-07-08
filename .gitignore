@@ -1,0 +1,87 @@
+# Unity 项目通用 .gitignore
+# ==========================
+
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Asset metadata (only .meta files should be tracked)
+# *.meta 应该提交，所以不排除
+
+# iOS
+*.a
+*.m
+*.mm
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+
+# Visual Studio
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.userprefsproj
+*.pidb
+*.booproj
+*.svd
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+*.idea/
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Mono / .NET
+*.pidb
+*.userprefs
+*~.swp
+*.pdb
+*.mdb
+*.ilk
+*.exp
+
+# Unity3D generated meta files (only needed when merging)
+# !**/*.meta
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.DS_Store*
+.AppleDouble
+.LSOverride
+Icon
+._*
+*.dmg
+*.dmg.sparseimage
+*.app
+
+# Linux
+*.~lock*
+
+# 会话记录（AI 与开发者的对话日志）
+SESSION_LOG.md
+
+# End of .gitignore
